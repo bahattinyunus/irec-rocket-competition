@@ -297,3 +297,7 @@ Benimle iletişime geçmek için GitHub profilimi veya aşağıdaki kanalları k
 ---
 ### ⚖️ Yasal Uyarı (Disclaimer)
 Bu depo, akademik ve eğitim amaçlı bir **kişisel projedir**. İçerikteki bazı teknolojiler (özellikle itki ve navigasyon sistemleri), uluslararası düzenlemelere tabi olabilir. Bu kodların kullanımıyla oluşabilecek durumlardan kullanıcı sorumludur.
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
