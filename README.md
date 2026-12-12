@@ -298,10 +298,12 @@ Benimle iletişime geçmek için GitHub profilimi veya aşağıdaki kanalları k
 ### ⚖️ Yasal Uyarı (Disclaimer)
 Bu depo, akademik ve eğitim amaçlı bir **kişisel projedir**. İçerikteki bazı teknolojiler (özellikle itki ve navigasyon sistemleri), uluslararası düzenlemelere tabi olabilir. Bu kodların kullanımıyla oluşabilecek durumlardan kullanıcı sorumludur.
 
+---
+
 <!-- ARAT-DYNAMICS-BRAND -->
 <p align="center">
   <a href="https://github.com/ARAT-DYNAMICS">
-    <img src="https://img.shields.io/badge/ARAT_DYNAMICS-AEROSPACE%20%26%20DEFENSE-0B3D91?style=for-the-badge" alt="Aerospace & Defense" />
+    <img src="https://img.shields.io/badge/ARAT_DYNAMICS-SOFTWARE%20%26%20OPEN%20SOURCE-111827?style=for-the-badge" alt="Arat Dynamics" />
   </a>
 </p>
 
